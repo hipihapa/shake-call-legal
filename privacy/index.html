@@ -108,15 +108,20 @@
 
       <h2>3. Where your data is stored</h2>
       <p>
-        Your app content and preferences (such as contacts, skins, and settings)
-        are stored locally on your device. Your account identity is managed by
-        Clerk. If you uninstall the App, locally stored data is removed with it.
+        Your account identity is managed by
+        <strong>Clerk</strong>. App content and preferences — including contacts,
+        skins, settings, notification inbox items, and related usage data — are
+        stored in our cloud backend powered by <strong>Convex</strong>, so they
+        can sync across your devices when you are signed in. Some temporary or
+        device-only data (such as motion processing for shake detection) stays on
+        your device and is not uploaded.
       </p>
 
       <h2>4. How we use information</h2>
       <ul>
         <li>To sign you in and maintain your account.</li>
         <li>To create and customize simulated calls the way you configured them.</li>
+        <li>To sync your contacts, skins, and settings across devices.</li>
         <li>To detect shakes and trigger calls, including in the background where supported.</li>
         <li>To send notifications you have enabled.</li>
         <li>To maintain security and diagnose technical issues.</li>
@@ -137,6 +142,7 @@
       <p>We rely on trusted third parties to run Shake Call, including:</p>
       <ul>
         <li><strong>Clerk</strong> — authentication and account management</li>
+        <li><strong>Convex</strong> — cloud database and file storage for app content</li>
         <li><strong>Google and Apple</strong> — sign-in identity providers</li>
       </ul>
       <p>
@@ -146,10 +152,12 @@
 
       <h2>7. Data retention and deletion</h2>
       <p>
-        We keep your account while it is active. You can delete your account from
-        within the App, which removes your Clerk account. You can also contact us
-        at the email above for help. Locally stored content is removed when you
-        delete your account or uninstall the App.
+        We keep your account and associated cloud data while your account is
+        active. You can delete your account from within the App, which removes
+        your Clerk account and deletes your associated Shake Call cloud data
+        (contacts, settings, notifications, skins, and related records). You can
+        also contact us at the email above for help. Data stored only on your
+        device is removed when you uninstall the App.
       </p>
 
       <h2>8. Security</h2>
